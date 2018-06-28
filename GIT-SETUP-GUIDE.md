@@ -21,25 +21,22 @@ stj3rn: the emil and name does not have to be correct
 Cyrus Jackson: mod is on the way :p
 stj3rn: great!
 stj3rn: 7) after download, go back to mydocuments/paradox interactive/hoi IV/ -> mod/ -> copy any of the .mod files, rename it to whatever. -> replace text with this:
-stj3rn: name="Total War - Black ICE Submod"
+stj3rn: name="Total War Mod Local"
 path="_Backup_(2016-12-22_12-58-26)/mod/bicemodded/"
-dependencies={
-"Blackice HOI IV"
-"Blackice HOI IV gfx-addon"
-}
+
 tags={
 "Balance"
 "Gameplay"
 }
 picture="BICE_TW.jpg"
 remote_file_id="806209426"
-supported_version="1.4.1"
+supported_version="1.5.*"
 stj3rn: .
 stj3rn: .
 stj3rn: .
 stj3rn: Adjust the path so that it points to your "bicemodded" folder, it should be : path="_Backup_(xxxxxxxxx)/hoi4_mod/bicemodded/" I think
 stj3rn: you need to inptut the stuff where the "xxxxxx" is
-stj3rn: 8) chnage the line: name="Total War - Black ICE Submod" to another name, "...submod local" maybe. Launch game -> see if you now have "Total War - Black ICE Submod local" in you modlauncher list
+stj3rn: 8) change the line: name="Total War Mod" to another name, "...Local" maybe. Launch game -> see if you now have "Total War Mod Local" in you modlauncher list
 Cyrus Jackson: almost done
 Cyrus Jackson: yep it's here
 Cyrus Jackson: submod local
@@ -50,7 +47,7 @@ stj3rn: great
 stj3rn: after you restart PC the git folders will have color icons, you probably dont have that yet
 stj3rn: so now go to hoi4_mod or whatever the main folder is called
 Cyrus Jackson: yeah
-stj3rn: right click -> switch/checkout -> click 3 dots -> remotes -> hoi_1_40 -> okay
+stj3rn: right click -> switch/checkout -> click 3 dots -> remotes -> NEW_CCP_TAG_1_5_3 -> okay
 stj3rn: thats the latest branch so we need to switch to that
 stj3rn: right click -> Git Turtoise ->.... ****** I forgot that step
 Cyrus Jackson: ah there lol
@@ -74,11 +71,11 @@ stj3rn: I forgot to tell you to save btw
 stj3rn: do you see your pending change?
 Cyrus Jackson: yep
 stj3rn: okay great now exit that
-stj3rn: right click -> commit -> make sure its commiting to hoi_1_40 branch, should be obvious -> enter soem comment -> press commit
+stj3rn: right click -> commit -> make sure its commiting to NEW_CCP_TAG_1_5_3 branch, should be obvious -> enter soem comment -> press commit
 stj3rn: now get the log up again and see if there is a new commit done by you
 Cyrus Jackson: yeah
-stj3rn: if you see it -> right click -> g turtoise -> push -> make sure both "local" and "remote" is set to "HOI_1_40"
-Cyrus Jackson: HOI_1_40 test
+stj3rn: if you see it -> right click -> g turtoise -> push -> make sure both "local" and "remote" is set to "NEW_CCP_TAG_1_5_3"
+Cyrus Jackson: NEW_CCP_TAG_1_5_3 test
 Cyrus Jackson: ASTleaders.gfx
 Cyrus Jackson: 1 line added
 stj3rn: and when you click okay you push the commits to the github server
