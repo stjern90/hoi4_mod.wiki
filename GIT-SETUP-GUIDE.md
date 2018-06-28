@@ -55,7 +55,6 @@ Cyrus Jackson: I was searching in my original right click menu and wondering if 
 Cyrus Jackson: done
 Cyrus Jackson: Success
 stj3rn: now you should be able to do right click -> git turtoise -> show log
-stj3rn: if you do it on Black ICE folder you will see all their versions, like 2.3 and 2.2
 stj3rn: if you do it on bicemodded you will see all our commits
 stj3rn: you can always right click anywhere in such a log and to "comapre with working tree", or just lcick in the list to get a new list with file schanged in that commit
 Cyrus Jackson: yep I see it
